@@ -1,0 +1,31 @@
+body{
+    background-color: gray;
+    width: 100%;
+}
+h1{
+    color: purple;
+    font-weight: bold;
+
+}
+li{
+    color: red;
+    font-size: large;
+}
+table, th, td{
+    border: 1px solid black;
+}
+.author{
+    width: 120px;
+}
+
+.title{
+width: 250px;
+}
+
+.genre{
+width: 100px;
+}
+
+.reason{
+    width:120px;
+}
